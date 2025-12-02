@@ -1,0 +1,32 @@
+.home{
+    width: 100%;
+    height: calc(100vh - 90px);
+    background-image: url(../../../public/images/roxanne-bohman-PPGo_aY_zX0-unsplash.jpg);
+    background-size: cover;
+    background-position: center ;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.home .contaiber{
+    background-color: rgba(0, 0, 0, 0.393);
+    padding: 1.2rem;
+    border-radius: 30px;
+    color: #fff;
+    position: relative;
+}
+.contaiber button{
+    background-color: rgb(173,195,186);
+    border-radius: 20px;
+    padding: 0.5rem;
+    border: none;
+    outline: none;
+    color: #fff;
+    position: absolute;
+    bottom: -18px;
+    left: 40%;
+
+
+}

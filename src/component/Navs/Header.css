@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Antic+Slab&family=Dancing+Script:wght@400..700&family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Waterfall&display=swap');
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.1rem 3rem;
+  
+    background-color: #fff ;
+    border-top: 1px solid grey;
+    position: fixed;
+    width: 100%;
+    z-index: 333;
+    box-shadow: 0 5px 20px rgb(202, 215, 218);
+}
+ a{
+    color: black !important;
+   
+}
+.header .logo{
+ color: rgb(134, 150, 154);
+ font-family: "PT Serif", serif;
+ font-weight: 400;
+ font-style: normal;
+}
+.logo span{
+    font-family: "Ibarra Real Nova", serif;
+
+}
+.logo h6{
+    font-family: "Dancing Script", cursive;
+
+}
+.nav-links ul{
+    display: inline-flex;
+    list-style: none;
+}
+.nav-links ul li a:hover{
+    color: rgb(136, 197, 173) !important;
+}
+.nav-links ul:first-child{
+    color: rgb(136, 197, 173) !important;
+
+}
+ul li a{
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+.header-icons{
+    display: flex;
+    gap: 20px;
+}
+.header-icons div{
+    border: 1px solid  rgb(202, 215, 218);
+    border-radius: 50%;
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+}
+.heat-icon , .shopping{
+    position: relative;
+}
+.heat-icon  span, .shopping span{
+    position: absolute;
+    right: 0;
+    top: -10px;
+    background-color: rgb(173,195,186);
+    width: 15px;
+    height: 15px;
+    display: flex
+    ;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}

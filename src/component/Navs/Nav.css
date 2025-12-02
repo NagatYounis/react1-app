@@ -1,0 +1,13 @@
+.header-top{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.2rem;
+    background-color: rgb(201, 80, 177);
+}
+.header-top-menu{
+    display: block;
+}
+a{
+  color: azure !important;
+}
